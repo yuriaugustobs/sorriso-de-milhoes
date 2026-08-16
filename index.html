@@ -11,10 +11,14 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Kenia · Sorriso de Milhões — Mídia Kit 2026">
 <meta property="og:description" content="Transformando sorrisos em conexão e conexão em resultados. Parcerias com marcas em Divinópolis e região.">
-<meta property="og:image" content="assets/kenia-hero.png">
+<meta property="og:image" content="https://sorrisodemilhoes.com.br/assets/kenia-hero-fallback.jpg">
+<meta property="og:image:width" content="980">
+<meta property="og:image:height" content="1290">
+<meta property="og:url" content="https://sorrisodemilhoes.com.br/">
 <meta property="og:site_name" content="Sorriso de Milhões">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/grafismo-emoji.png" type="image/png">
+<link rel="icon" href="assets/grafismo-emoji-180.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/grafismo-emoji-180.png">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -40,7 +44,19 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<!-- a foto do hero é o maior elemento visível: busca antecipada -->
+<link rel="preload" as="image" fetchpriority="high"
+      href="assets/kenia-hero-700.webp"
+      imagesrcset="assets/kenia-hero-700.webp 700w,
+                   assets/kenia-hero-980.webp 980w,
+                   assets/kenia-hero-1400.webp 1400w"
+      imagesizes="(max-width:900px) 92vw, min(46vw,620px)"
+      type="image/webp">
+
+<!-- fontes carregadas sem bloquear a renderização -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet"></noscript>
 <style>
 /* ============================================================
    SORRISO DE MILHÕES — sistema visual do mídia kit
@@ -49,6 +65,8 @@
   --roxo-profundo:#2A1B3C;
   --roxo-alt:#241631;
   --coral:#FF6964;
+  /* coral acessível: usado sempre que houver texto branco por cima (4.56:1) */
+  --coral-texto:#D93A34;
   --amarelo:#FFCC00;
   --rosa-choque:#F72585;
   --verde:#00C46A;
@@ -219,7 +237,7 @@ section{position:relative}
 }
 .btn svg{flex:none}
 .btn--coral{
-  background:var(--coral);color:#fff;
+  background:var(--coral-texto);color:#fff;
   box-shadow:0 14px 30px -14px rgba(255,105,100,.85);
 }
 .btn--coral:hover{transform:translateY(-3px);box-shadow:0 20px 38px -14px rgba(255,105,100,.95)}
@@ -430,6 +448,8 @@ section{position:relative}
   position:absolute;
   top:-8%;left:-6%;
   width:min(64%,860px);
+  height:auto;
+  aspect-ratio:3000/2694;
   max-width:none;
   /* o desenho ocupa a metade esquerda do PNG; a metade direita é vazia */
   clip-path:inset(0 50% 0 0);
@@ -439,6 +459,8 @@ section{position:relative}
   position:absolute;
   top:-14%;right:-10%;
   width:min(46%,660px);
+  height:auto;
+  aspect-ratio:933/877;
   max-width:none;
 }
 
@@ -474,7 +496,7 @@ section{position:relative}
    MARQUEE
    ============================================================ */
 .marquee{
-  background:var(--coral);
+  background:var(--coral-texto);
   color:#fff;
   padding-block:16px;
   overflow:hidden;
@@ -1087,8 +1109,10 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
   transform:translateY(24px);
   transition:opacity .8s var(--ease),transform .8s var(--ease);
   transition-delay:var(--d,0ms);
+  /* o reveal não pode empurrar o layout: isola a pintura do fluxo */
+  will-change:opacity,transform;
 }
-.rv.revelado{opacity:1;transform:none}
+.rv.revelado{opacity:1;transform:none;will-change:auto}
 
 /* ============================================================
    RESPONSIVO
@@ -1207,7 +1231,9 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
 <header class="cabecalho" id="cabecalho">
   <div class="wrap">
     <a class="logo" href="#topo" aria-label="Kenia — Sorriso de Milhões, ir para o topo">
-      <img src="assets/grafismo-emoji.png" alt="" width="30" height="30" aria-hidden="true">
+      <img src="assets/grafismo-emoji-60.webp"
+           srcset="assets/grafismo-emoji-60.webp 60w, assets/grafismo-emoji-120.webp 120w"
+           sizes="30px" alt="" width="30" height="30" aria-hidden="true">
       <span class="logo-txt">Kenia
         <small>Sorriso de Milhões</small>
       </span>
@@ -1248,8 +1274,17 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
 
   <!-- camada de fundo: assets originais do mídia kit (mancha branca + sol amarelo) -->
   <div class="hero-fundo" aria-hidden="true">
-    <img class="hero-mancha" src="assets/grafismo-sol.png" alt="" fetchpriority="high" decoding="async">
-    <img class="hero-sol" src="assets/grafismo-flor.png" alt="" fetchpriority="high" decoding="async">
+    <img class="hero-mancha" src="assets/grafismo-sol-900.webp"
+         srcset="assets/grafismo-sol-500.webp 500w,
+                 assets/grafismo-sol-900.webp 900w,
+                 assets/grafismo-sol-1600.webp 1600w"
+         sizes="(max-width:900px) 64vw, min(64vw,860px)"
+         alt="" decoding="async">
+    <img class="hero-sol" src="assets/grafismo-flor-500.webp"
+         srcset="assets/grafismo-flor-500.webp 500w,
+                 assets/grafismo-flor-933.webp 933w"
+         sizes="(max-width:900px) 62vw, min(46vw,660px)"
+         alt="" decoding="async">
   </div>
 
   <!-- estilhaço rosa -->
@@ -1312,8 +1347,12 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
 
       <div class="hero-foto rv" style="--d:120ms">
         <picture>
-          <source srcset="assets/kenia-hero.webp" type="image/webp">
-          <img src="assets/kenia-hero.png"
+          <source type="image/webp"
+                  srcset="assets/kenia-hero-700.webp 700w,
+                          assets/kenia-hero-980.webp 980w,
+                          assets/kenia-hero-1400.webp 1400w"
+                  sizes="(max-width:900px) 92vw, min(46vw,620px)">
+          <img src="assets/kenia-hero-fallback.jpg"
                width="1400" height="1843"
                fetchpriority="high" decoding="async"
                alt="Kenia sorrindo, com a mão apoiada no queixo, em foto de estúdio com contorno gráfico em amarelo e rosa.">
@@ -1370,9 +1409,13 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
       <div class="foto-quem rv" style="--d:140ms">
         <div class="moldura">
           <picture>
-            <source srcset="assets/kenia-quem-sou.webp" type="image/webp">
-            <img src="assets/kenia-quem-sou.png"
-                 width="1200" height="1391" loading="lazy" decoding="async"
+            <source type="image/webp"
+                    srcset="assets/kenia-quem-sou-500.webp 500w,
+                            assets/kenia-quem-sou-700.webp 700w,
+                            assets/kenia-quem-sou-900.webp 900w"
+                    sizes="(max-width:900px) 92vw, min(38vw,460px)">
+            <img src="assets/kenia-quem-sou-fallback.jpg"
+                 width="1200" height="1391" decoding="async"
                  alt="Kenia de corpo inteiro, sorrindo, com blazer preto sobre os ombros e calça preta.">
           </picture>
         </div>
@@ -1833,7 +1876,9 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
 
       <div>
         <a class="logo" href="#topo">
-          <img src="assets/grafismo-emoji.png" alt="" width="30" height="30" loading="lazy" aria-hidden="true">
+          <img src="assets/grafismo-emoji-60.webp"
+               srcset="assets/grafismo-emoji-60.webp 60w, assets/grafismo-emoji-120.webp 120w"
+               sizes="30px" alt="" width="30" height="30" loading="lazy" aria-hidden="true">
           <span class="logo-txt">Kenia
             <small>Sorriso de Milhões</small>
           </span>
@@ -1905,16 +1950,20 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
   var zap = document.getElementById('zap-flutuante');
   var ticking = false;
   function aoRolar(){
-    if (window.scrollY > 40) cabecalho.classList.add('solido');
+    /* lê a geometria UMA vez, antes de qualquer escrita — evita reflow forçado */
+    var y = window.scrollY;
+    var alturaJanela = window.innerHeight;
+
+    if (y > 40) cabecalho.classList.add('solido');
     else cabecalho.classList.remove('solido');
 
     /* o botão aparece depois que o hero sai de cena */
     if (zap){
-      if (window.scrollY > window.innerHeight * 0.55) zap.classList.add('visivel');
+      if (y > alturaJanela * 0.55) zap.classList.add('visivel');
       else zap.classList.remove('visivel');
     }
 
-    aplicaParallax();
+    aplicaParallax(y, alturaJanela);
     ticking = false;
   }
   window.addEventListener('scroll', function(){
@@ -1950,10 +1999,11 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
 
   /* ---------- parallax leve das formas do hero ---------- */
   var formas = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
-  function aplicaParallax(){
+  function aplicaParallax(y, alturaJanela){
     if (semMovimento || !formas.length) return;
-    var y = window.scrollY;
-    if (y > window.innerHeight * 1.2) return;
+    if (y === undefined) y = window.scrollY;
+    if (alturaJanela === undefined) alturaJanela = window.innerHeight;
+    if (y > alturaJanela * 1.2) return;
     for (var i = 0; i < formas.length; i++){
       var f = formas[i];
       var fator = parseFloat(f.getAttribute('data-parallax')) || 0;
