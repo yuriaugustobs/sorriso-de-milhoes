@@ -790,6 +790,73 @@ a.post-card:hover .leia-mais::after{transform:translateX(4px)}
 }
 
 /* ============================================================
+   CTA DE AFILIADO
+   Caixa discreta para indicar recursos pagos. Sempre vem com
+   disclaimer visível e label "Indicação".
+   ============================================================ */
+.cta-afiliado{
+  background:#fff;
+  border:2px dashed var(--amarelo);
+  border-radius:var(--raio);
+  padding:32px 32px;
+  margin:48px 0;
+  text-align:left;
+  position:relative;
+}
+.cta-afiliado .olho-afiliado{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.7rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;
+  color:var(--roxo-profundo);
+  background:var(--amarelo);
+  padding:5px 12px;
+  border-radius:999px;
+  margin-bottom:14px;
+}
+.cta-afiliado h3{
+  font-size:1.3rem;
+  color:var(--roxo-profundo);
+  margin-bottom:12px;
+  letter-spacing:-.01em;
+  line-height:1.25;
+}
+.cta-afiliado p{
+  font-size:1rem;
+  line-height:1.7;
+  color:var(--texto-corpo);
+  margin-bottom:18px;
+}
+.cta-afiliado .btn--linha{
+  font-size:.9rem;
+  padding:13px 22px;
+}
+.cta-afiliado .nota-afiliado{
+  margin-top:14px;
+  margin-bottom:0;
+  font-size:.78rem;
+  color:var(--texto-suave);
+  font-style:italic;
+  line-height:1.5;
+}
+
+/* disclaimer de afiliação no rodapé */
+.afiliado-disclaimer{
+  font-size:.76rem;
+  color:rgba(255,255,255,.5);
+  margin-top:14px;
+  max-width:64ch;
+  line-height:1.5;
+}
+.afiliado-disclaimer a{color:rgba(255,255,255,.7);text-decoration:underline}
+.afiliado-disclaimer a:hover{color:rgba(255,255,255,.95)}
+
+@media (max-width:760px){
+  .cta-afiliado{padding:24px 20px}
+  .cta-afiliado h3{font-size:1.15rem}
+  .cta-afiliado p{font-size:.95rem}
+}
+
+/* ============================================================
    MOVIMENTO REDUZIDO
    ============================================================ */
 @media (prefers-reduced-motion:reduce){
