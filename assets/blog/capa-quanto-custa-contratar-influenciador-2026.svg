@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Capa: Quanto custa contratar um influenciador em 2026">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A1B3C"/>
+      <stop offset="100%" stop-color="#241631"/>
+    </linearGradient>
+    <radialGradient id="sol" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00C46A" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00C46A" stop-opacity="0.45"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- estilhaços -->
+  <g stroke="#FFFFFF" stroke-width="1" opacity="0.2">
+    <line x1="100" y1="100" x2="160" y2="160"/>
+    <line x1="1060" y1="200" x2="1110" y2="260"/>
+    <line x1="980" y1="540" x2="1040" y2="600"/>
+    <line x1="80" y1="580" x2="140" y2="640"/>
+    <line x1="500" y1="80" x2="560" y2="120"/>
+  </g>
+
+  <!-- estrelinhas -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <path d="M 250 200 L 254 212 L 266 216 L 254 220 L 250 232 L 246 220 L 234 216 L 246 212 Z"/>
+    <path d="M 940 130 L 943 140 L 953 143 L 943 146 L 940 156 L 937 146 L 927 143 L 937 140 Z"/>
+    <path d="M 400 540 L 404 552 L 416 556 L 404 560 L 400 572 L 396 560 L 384 556 L 396 552 Z"/>
+    <path d="M 1080 420 L 1083 430 L 1093 433 L 1083 436 L 1080 446 L 1077 436 L 1067 433 L 1077 430 Z"/>
+    <path d="M 720 60 L 723 70 L 733 73 L 723 76 L 720 86 L 717 76 L 707 73 L 717 70 Z"/>
+  </g>
+
+  <!-- sol verde canto superior direito -->
+  <circle cx="180" cy="170" r="100" fill="url(#sol)" opacity="0.7"/>
+  <g stroke="#00C46A" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <line x1="180" y1="30" x2="180" y2="50"/>
+    <line x1="300" y1="170" x2="320" y2="170"/>
+    <line x1="260" y1="90" x2="272" y2="78"/>
+    <line x1="100" y1="90" x2="88" y2="78"/>
+    <line x1="260" y1="250" x2="272" y2="262"/>
+  </g>
+
+  <!-- flor estilizada rosa-choque canto inferior esquerdo -->
+  <g transform="translate(170 560)" opacity="0.55">
+    <g stroke="#F72585" stroke-width="3" stroke-linejoin="round" fill="none">
+      <path d="M 0 -45 A 19 19 0 0 1 23.5 -33.7 A 19 19 0 0 1 29.2 -8.3 A 19 19 0 0 1 13 12 A 19 19 0 0 1 -13 12 A 19 19 0 0 1 -29.2 -8.3 A 19 19 0 0 1 -23.5 -33.7 A 19 19 0 0 1 0 -45 Z"/>
+    </g>
+    <g stroke="#F72585" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M -9 -19 v 5 M 9 -19 v 5 M -9 -5 c 2.6 4.6 5.6 6.9 9 6.9 s 6.4 -2.3 9 -6.9"/>
+    </g>
+  </g>
+
+  <!-- tag de categoria (pill) canto superior esquerdo -->
+  <g transform="translate(60 60)">
+    <rect x="0" y="0" width="138" height="38" rx="19" fill="none" stroke="#00C46A" stroke-width="1.5"/>
+    <text x="69" y="25" font-family="Outfit, system-ui, sans-serif" font-weight="700" font-size="14" fill="#00C46A" text-anchor="middle" letter-spacing="1.4">NEGÓCIOS</text>
+  </g>
+
+  <!-- título do post (2-3 linhas) -->
+  <g font-family="Outfit, system-ui, sans-serif" font-weight="800" fill="#FFFFFF" letter-spacing="-1.2">
+    <text x="60" y="430" font-size="68" text-anchor="start">Quanto custa</text>
+    <text x="60" y="510" font-size="68" text-anchor="start">contratar um</text>
+    <text x="60" y="590" font-size="68" text-anchor="start">influenciador 2026</text>
+  </g>
+
+  <text x="60" y="630" font-family="Outfit, system-ui, sans-serif" font-weight="500" font-size="18" fill="#FFFFFF" opacity="0.6" text-anchor="start">Kenia · Sorriso de Milhões</text>
+</svg>

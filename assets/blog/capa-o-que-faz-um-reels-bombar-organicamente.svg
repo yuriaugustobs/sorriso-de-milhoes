@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Capa: O que faz um Reels bombar organicamente">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A1B3C"/>
+      <stop offset="100%" stop-color="#241631"/>
+    </linearGradient>
+    <radialGradient id="sol" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFCC00" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFCC00" stop-opacity="0.55"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- estilhaços -->
+  <g stroke="#FFFFFF" stroke-width="1" opacity="0.2">
+    <line x1="140" y1="60" x2="200" y2="120"/>
+    <line x1="1030" y1="100" x2="1080" y2="160"/>
+    <line x1="970" y1="480" x2="1030" y2="540"/>
+    <line x1="50" y1="520" x2="110" y2="580"/>
+    <line x1="450" y1="40" x2="510" y2="80"/>
+  </g>
+
+  <!-- estrelinhas -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <path d="M 200 200 L 204 212 L 216 216 L 204 220 L 200 232 L 196 220 L 184 216 L 196 212 Z"/>
+    <path d="M 920 100 L 923 110 L 933 113 L 923 116 L 920 126 L 917 116 L 907 113 L 917 110 Z"/>
+    <path d="M 380 460 L 384 472 L 396 476 L 384 480 L 380 492 L 376 480 L 364 476 L 376 472 Z"/>
+    <path d="M 1060 400 L 1063 410 L 1073 413 L 1063 416 L 1060 426 L 1057 416 L 1047 413 L 1057 410 Z"/>
+    <path d="M 700 60 L 703 70 L 713 73 L 703 76 L 700 86 L 697 76 L 687 73 L 697 70 Z"/>
+  </g>
+
+  <!-- sol amarelo grande canto superior direito -->
+  <circle cx="980" cy="180" r="120" fill="url(#sol)" opacity="0.85"/>
+  <g stroke="#FFCC00" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <line x1="980" y1="20" x2="980" y2="44"/>
+    <line x1="1110" y1="180" x2="1134" y2="180"/>
+    <line x1="1070" y1="90" x2="1082" y2="78"/>
+    <line x1="890" y1="90" x2="878" y2="78"/>
+    <line x1="1070" y1="270" x2="1082" y2="282"/>
+    <line x1="890" y1="270" x2="878" y2="282"/>
+  </g>
+
+  <!-- flor amarela canto inferior esquerdo -->
+  <g transform="translate(180 560)" opacity="0.7">
+    <g stroke="#FFCC00" stroke-width="3" stroke-linejoin="round" fill="none">
+      <path d="M 0 -45 A 19 19 0 0 1 23.5 -33.7 A 19 19 0 0 1 29.2 -8.3 A 19 19 0 0 1 13 12 A 19 19 0 0 1 -13 12 A 19 19 0 0 1 -29.2 -8.3 A 19 19 0 0 1 -23.5 -33.7 A 19 19 0 0 1 0 -45 Z"/>
+    </g>
+    <g stroke="#FFCC00" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M -9 -19 v 5 M 9 -19 v 5 M -9 -5 c 2.6 4.6 5.6 6.9 9 6.9 s 6.4 -2.3 9 -6.9"/>
+    </g>
+  </g>
+
+  <!-- tag de categoria (pill) canto superior esquerdo -->
+  <g transform="translate(60 60)">
+    <rect x="0" y="0" width="178" height="38" rx="19" fill="none" stroke="#FFCC00" stroke-width="1.5"/>
+    <text x="89" y="25" font-family="Outfit, system-ui, sans-serif" font-weight="700" font-size="14" fill="#FFCC00" text-anchor="middle" letter-spacing="1.4">CRIATIVIDADE</text>
+  </g>
+
+  <!-- título do post (3 linhas) -->
+  <g font-family="Outfit, system-ui, sans-serif" font-weight="800" fill="#FFFFFF" letter-spacing="-1.2">
+    <text x="60" y="430" font-size="68" text-anchor="start">O que faz um</text>
+    <text x="60" y="510" font-size="68" text-anchor="start">Reels bombar</text>
+    <text x="60" y="590" font-size="68" text-anchor="start">organicamente</text>
+  </g>
+
+  <text x="60" y="630" font-family="Outfit, system-ui, sans-serif" font-weight="500" font-size="18" fill="#FFFFFF" opacity="0.6" text-anchor="start">Kenia · Sorriso de Milhões</text>
+</svg>

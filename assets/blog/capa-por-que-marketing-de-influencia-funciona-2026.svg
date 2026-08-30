@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Capa: Por que o marketing de influência ainda funciona em 2026">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A1B3C"/>
+      <stop offset="100%" stop-color="#241631"/>
+    </linearGradient>
+    <radialGradient id="sol" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F72585" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F72585" stop-opacity="0.5"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- estilhaços -->
+  <g stroke="#FFFFFF" stroke-width="1" opacity="0.2">
+    <line x1="110" y1="120" x2="170" y2="180"/>
+    <line x1="1040" y1="80" x2="1090" y2="140"/>
+    <line x1="960" y1="520" x2="1020" y2="580"/>
+    <line x1="70" y1="560" x2="130" y2="620"/>
+    <line x1="490" y1="100" x2="550" y2="140"/>
+  </g>
+
+  <!-- estrelinhas -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <path d="M 230 200 L 234 212 L 246 216 L 234 220 L 230 232 L 226 220 L 214 216 L 226 212 Z"/>
+    <path d="M 910 240 L 913 250 L 923 253 L 913 256 L 910 266 L 907 256 L 897 253 L 907 250 Z"/>
+    <path d="M 420 500 L 424 512 L 436 516 L 424 520 L 420 532 L 416 520 L 404 516 L 416 512 Z"/>
+    <path d="M 1070 380 L 1073 390 L 1083 393 L 1073 396 L 1070 406 L 1067 396 L 1057 393 L 1067 390 Z"/>
+    <path d="M 720 80 L 723 90 L 733 93 L 723 96 L 720 106 L 717 96 L 707 93 L 717 90 Z"/>
+  </g>
+
+  <!-- sol rosa-choque canto superior direito -->
+  <circle cx="1010" cy="190" r="105" fill="url(#sol)" opacity="0.8"/>
+  <g stroke="#F72585" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <line x1="1010" y1="40" x2="1010" y2="60"/>
+    <line x1="1130" y1="190" x2="1150" y2="190"/>
+    <line x1="1090" y1="110" x2="1102" y2="98"/>
+    <line x1="930" y1="110" x2="918" y2="98"/>
+    <line x1="1090" y1="270" x2="1102" y2="282"/>
+  </g>
+
+  <!-- flor coral canto inferior esquerdo -->
+  <g transform="translate(170 540)" opacity="0.65">
+    <g stroke="#FF6964" stroke-width="3" stroke-linejoin="round" fill="none">
+      <path d="M 0 -45 A 19 19 0 0 1 23.5 -33.7 A 19 19 0 0 1 29.2 -8.3 A 19 19 0 0 1 13 12 A 19 19 0 0 1 -13 12 A 19 19 0 0 1 -29.2 -8.3 A 19 19 0 0 1 -23.5 -33.7 A 19 19 0 0 1 0 -45 Z"/>
+    </g>
+    <g stroke="#FF6964" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M -9 -19 v 5 M 9 -19 v 5 M -9 -5 c 2.6 4.6 5.6 6.9 9 6.9 s 6.4 -2.3 9 -6.9"/>
+    </g>
+  </g>
+
+  <!-- tag de categoria (pill) canto superior esquerdo -->
+  <g transform="translate(60 60)">
+    <rect x="0" y="0" width="148" height="38" rx="19" fill="none" stroke="#FF6964" stroke-width="1.5"/>
+    <text x="74" y="25" font-family="Outfit, system-ui, sans-serif" font-weight="700" font-size="14" fill="#FF6964" text-anchor="middle" letter-spacing="1.4">MARKETING</text>
+  </g>
+
+  <!-- título do post (3 linhas) -->
+  <g font-family="Outfit, system-ui, sans-serif" font-weight="800" fill="#FFFFFF" letter-spacing="-1.2">
+    <text x="60" y="430" font-size="68" text-anchor="start">Por que o marketing</text>
+    <text x="60" y="510" font-size="68" text-anchor="start">de influência</text>
+    <text x="60" y="590" font-size="68" text-anchor="start">ainda funciona em 2026</text>
+  </g>
+
+  <text x="60" y="630" font-family="Outfit, system-ui, sans-serif" font-weight="500" font-size="18" fill="#FFFFFF" opacity="0.6" text-anchor="start">Kenia · Sorriso de Milhões</text>
+</svg>

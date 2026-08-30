@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog · Sorriso de Milhões</title>
+    <link>https://sorrisodemilhoes.com.br/blog/</link>
+    <description>Artigos da Kenia sobre marketing de influência, parcerias creator-marca e bastidores de conteúdo orgânico.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Sun, 30 Aug 2026 10:00:00 -0300</lastBuildDate>
+    <atom:link href="https://sorrisodemilhoes.com.br/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Como avaliar um influenciador antes de fechar parceria: 7 sinais que separam quem entrega resultado de quem só tem número bonito</title>
+      <link>https://sorrisodemilhoes.com.br/blog/como-avaliar-influenciador-antes-de-fechar-parceria/</link>
+      <description>Guia direto para marcas que não querem cair em cilada: como ler métricas, identificar números comprados e descobrir quem realmente entrega alcance orgânico antes de fechar uma parceria.</description>
+      <pubDate>Sun, 30 Aug 2026 10:00:00 -0300</pubDate>
+      <guid isPermaLink="true">https://sorrisodemilhoes.com.br/blog/como-avaliar-influenciador-antes-de-fechar-parceria/</guid>
+    </item>
+    <item>
+      <title>Quanto custa contratar um influenciador em 2026: guia honesto para pequenas empresas</title>
+      <link>https://sorrisodemilhoes.com.br/blog/quanto-custa-contratar-influenciador-2026/</link>
+      <description>Faixas reais de preço, o que entra e o que não entra no orçamento, e como pequeno empresário negocia sem perder qualidade — escrito por quem está do outro lado da mesa.</description>
+      <pubDate>Sun, 30 Aug 2026 10:00:00 -0300</pubDate>
+      <guid isPermaLink="true">https://sorrisodemilhoes.com.br/blog/quanto-custa-contratar-influenciador-2026/</guid>
+    </item>
+    <item>
+      <title>O que faz um Reels bombar organicamente (mesmo sem aparecer no Explore)</title>
+      <link>https://sorrisodemilhoes.com.br/blog/o-que-faz-um-reels-bombar-organicamente/</link>
+      <description>Os bastidores do que realmente faz um Reels travar atenção: gancho, ritmo, legenda, escolha de pauta e os pequenos detalhes que o algoritmo recompensa em 2026.</description>
+      <pubDate>Sun, 30 Aug 2026 10:00:00 -0300</pubDate>
+      <guid isPermaLink="true">https://sorrisodemilhoes.com.br/blog/o-que-faz-um-reels-bombar-organicamente/</guid>
+    </item>
+    <item>
+      <title>Por que o marketing de influência ainda funciona em 2026 (e como não cair em cilada)</title>
+      <link>https://sorrisodemilhoes.com.br/blog/por-que-marketing-de-influencia-funciona-2026/</link>
+      <description>Mesmo com IA, RCS e mil mudanças no algoritmo, marketing de influência continua entregando ROI. O segredo está em escolher certo, medir certo e confiar menos em vaidade.</description>
+      <pubDate>Sun, 30 Aug 2026 10:00:00 -0300</pubDate>
+      <guid isPermaLink="true">https://sorrisodemilhoes.com.br/blog/por-que-marketing-de-influencia-funciona-2026/</guid>
+    </item>
+  </channel>
+</rss>

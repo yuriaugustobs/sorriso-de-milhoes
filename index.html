@@ -19,6 +19,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/grafismo-emoji-180.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/grafismo-emoji-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="alternate" type="application/rss+xml" title="Blog Sorriso de Milhões" href="/feed.xml">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -26,6 +28,7 @@
   "name":"Kenia — Sorriso de Milhões",
   "url":"https://www.instagram.com/kenia_sorrisodemilhoes/",
   "jobTitle":"Criadora de conteúdo digital",
+  "blog":"https://sorrisodemilhoes.com.br/blog/",
   "telephone":"+5537988292577",
   "address":{
     "@type":"PostalAddress",
@@ -1238,9 +1241,57 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
   .hero-foto img{animation:none}
   .barra-org i{width:94%}
 }
+
+/* ---------- badge flutuante do desenvolvedor ---------- */
+.dev-badge{
+  position:fixed;
+  left:20px;
+  bottom:20px;
+  z-index:90;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  background:var(--offwhite);
+  color:var(--roxo-profundo);
+  font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.82rem;
+  font-weight:600;
+  padding:12px 18px 12px 14px;
+  border-radius:999px;
+  box-shadow:0 14px 32px -16px rgba(42,27,60,.35);
+  border:1px solid rgba(42,27,60,.1);
+  text-decoration:none;
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease),background-color .3s var(--ease);
+  animation:devBadgeIn .7s var(--ease) .5s both;
+  max-width:calc(100vw - 40px);
+}
+.dev-badge:hover{
+  transform:translateY(-3px);
+  background:#fff;
+  box-shadow:0 20px 40px -16px rgba(42,27,60,.45);
+}
+.dev-badge svg{width:18px;height:18px;flex:none;color:var(--verde)}
+.dev-badge .dev-badge-seta{width:14px;height:14px;color:var(--coral);margin-left:2px;transition:transform .25s var(--ease)}
+.dev-badge:hover .dev-badge-seta{transform:translateX(3px)}
+@keyframes devBadgeIn{from{transform:translateY(80px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media (prefers-reduced-motion:reduce){.dev-badge{animation:none}}
+@media (max-width:600px){
+  .dev-badge{left:14px;bottom:14px;font-size:.76rem;padding:10px 14px 10px 12px;gap:7px}
+  .dev-badge svg{width:16px;height:16px}
+}
 </style>
 </head>
 <body>
+
+<a class="dev-badge" href="https://api.whatsapp.com/send/?phone=5537996707290&amp;text=Ol%C3%A1%2C+Yuri%21+Vi+o+site+da+Kenia+Variedades+e+gostaria+de+um+or%C3%A7amento+para+um+site+como+esse.&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener" aria-label="Conversar com o desenvolvedor Yuri no WhatsApp sobre um site como este">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+  </svg>
+  <span>Quer um site como este?</span>
+  <svg class="dev-badge-seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M5 12h14M13 6l6 6-6 6"/>
+  </svg>
+</a>
 
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
@@ -1270,6 +1321,7 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
       <a href="#metricas">Números</a>
       <a href="#alcance">Alcance</a>
       <a href="#planos">Planos</a>
+      <a href="/blog/">Blog</a>
       <a href="#contato">Contato</a>
     </nav>
 
@@ -1288,6 +1340,7 @@ a.contato:hover{transform:translateY(-5px);box-shadow:var(--sombra-card-alta)}
     <a href="#metricas">Números</a>
     <a href="#alcance">Alcance</a>
     <a href="#planos">Planos</a>
+    <a href="/blog/">Blog</a>
     <a href="#contato">Contato</a>
   </nav>
   <a class="btn btn--coral btn--bloco" href="https://wa.me/5537988292577?text=Oi%2C%20Kenia!%20Vim%20pelo%20seu%20m%C3%ADdia%20kit%20e%20quero%20fazer%20uma%20parceria%20com%20a%20minha%20marca." target="_blank" rel="noopener">Fazer parceria</a>
